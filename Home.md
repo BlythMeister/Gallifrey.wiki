@@ -6,4 +6,4 @@ For user guide, the pages site (http://blythmeister.github.io/Gallifrey) should 
 
 # Contents
 
-* Developer Guidlines
+* [Developer Guidelines](https://github.com/BlythMeister/Gallifrey/wiki/Developer-Guidlines)
