@@ -7,3 +7,4 @@ For user guide, the pages site (http://blythmeister.github.io/Gallifrey) should 
 # Contents
 
 * [Developer Guidelines](https://github.com/BlythMeister/Gallifrey/wiki/Developer-Guidlines)
+* [Click-Once Walkthrough](https://github.com/BlythMeister/Gallifrey/wiki/Click-Once-Deployment-In-GitHub)
