@@ -2,11 +2,11 @@ Gallifrey uses semantic versioning.
 
 Each stable release is broken down by:
 
-Major.Minor.Patch
+`Major.Minor.Patch`
 
 A Beta release has an extra bit of information:
 
-Major.Minor.Patch.Build
+`Major.Minor.Patch.Build`
 
 Release versions are determined when nearing the end of a release cycle.
 Depending on the size of the the changes.
