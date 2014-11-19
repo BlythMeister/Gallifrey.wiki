@@ -17,7 +17,7 @@ From Visual Studio the publish of click once is done into 1 of 2 directories dep
 The "stable" version will publish to "..\..\deploy\stable\" whereas the beta will publish to "..\..\deploy\beta\"
 This is just so that someone with a Stable version doesn't accidentally get beta installs.
 
-The update URL is then set to "https://raw.githubusercontent.com/BlythMeister/Gallifrey/master/deploy/stable/" or for the beta version "https://raw.githubusercontent.com/BlythMeister/Gallifrey/develop/deploy/beta/"
+The update URL is then set to "http://blythmeister.github.io/Gallifrey.Releases/deploy/stable/" or for the beta version "http://blythmeister.github.io/Gallifrey.Releases/deploy/beta/"
 This is the path to where the updates are, once published in GitHub.
 
 The Gallifrey App using click-once will know to go to this URL when checking for updates.  The great this about this is that pushing updates is as simple as pushing a new version into GitHub.
