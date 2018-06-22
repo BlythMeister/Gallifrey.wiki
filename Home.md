@@ -2,7 +2,7 @@
 
 The Gallifrey wiki is the go to place for documentation on contributing & how things technically work.
 
-For user guide, the pages site (http://blythmeister.github.io/Gallifrey) should be used.
+For user guide, the pages site (https://GallifreyApp.co.uk) should be used.
 
 # Contents
 
