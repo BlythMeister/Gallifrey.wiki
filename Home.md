@@ -10,3 +10,4 @@ For user guide, the pages site (https://GallifreyApp.co.uk) should be used.
 * [Change Log](https://github.com/BlythMeister/Gallifrey/wiki/Change-Log)
 * [Beta App](https://github.com/BlythMeister/Gallifrey/wiki/Beta-App)
 * [Versioning](https://github.com/BlythMeister/Gallifrey/wiki/Versioning)
+* [Jira Connection](https://github.com/BlythMeister/Gallifrey/wiki/Getting-Access-To-A-Jira-Server)
